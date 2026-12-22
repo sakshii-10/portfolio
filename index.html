@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <script>
+(function(){
+  var t='light'; /* always open in light mode */
+  document.documentElement.setAttribute('data-theme',t);
+  window.__setTheme=function(n){
+    n=n==='light'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    try{localStorage.setItem('sk-theme',n)}catch(e){}
+    window.dispatchEvent(new CustomEvent('themechange',{detail:n}));
+  };
+})();
+</script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Sakshi Kothari — Finance Analyst</title>
+    <meta name="description" content="Sakshi Kothari, Finance Analyst in the UK: FP&A, variance analysis, Power BI, SQL, Python and AI-assisted reporting." />
+    
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div id="rb-bg" aria-hidden="true"></div>
+    <div id="root"></div>
+  <script defer src="assets/app.js"></script>
+  <script defer src="assets/effects.js"></script>
+
+</body>
+</html>
